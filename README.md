@@ -2,7 +2,7 @@
 
 **Information Technologies & Digital Innovation Engineering Student**
 
-Software developer focused on mobile and full-stack development. Building things, breaking things, and figuring out how to make them better.
+I'm a software development student who enjoys building mobile applications, learning new technologies, and improving through hands-on projects.
 
 > *WELCOME TO THE NEXT LEVEL.*
 
